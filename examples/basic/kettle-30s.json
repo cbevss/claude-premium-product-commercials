@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Vessa K1",
+    "category": "hardware"
+  },
+  "brand": {
+    "name": "Vessa",
+    "cta": "See it at vessa.example"
+  },
+  "structure": "hero-reveal",
+  "duration_s": 30,
+  "fps": "25",
+  "frame_count_policy": "nominal",
+  "total_frames": 750,
+  "market": "online",
+  "start_timecode": "00:00:00:00",
+  "beats": [
+    {
+      "id": "B01",
+      "role": "hook",
+      "start_frame": 0,
+      "frames": 50,
+      "end_frame": 50,
+      "tc_in": "00:00:00:00",
+      "tc_out": "00:00:02:00",
+      "seconds": 2.0,
+      "shot": {
+        "size": "ECU",
+        "move": "locked",
+        "speed": "slow",
+        "lens": "90-100 mm macro"
+      },
+      "visual": "One tactile event on Vessa K1 (a click, a pour, a hinge) with its true sound",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B02",
+      "role": "tease",
+      "start_frame": 50,
+      "frames": 50,
+      "end_frame": 100,
+      "tc_in": "00:00:02:00",
+      "tc_out": "00:00:04:00",
+      "seconds": 2.0,
+      "shot": {
+        "size": "ECU",
+        "move": "slide",
+        "speed": "slow",
+        "lens": "90-100 mm macro"
+      },
+      "visual": "Raking light crosses a material edge of Vessa K1",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B03",
+      "role": "tease",
+      "start_frame": 100,
+      "frames": 50,
+      "end_frame": 150,
+      "tc_in": "00:00:04:00",
+      "tc_out": "00:00:06:00",
+      "seconds": 2.0,
+      "shot": {
+        "size": "ECU",
+        "move": "rack-focus",
+        "speed": "normal",
+        "lens": "90-100 mm macro"
+      },
+      "visual": "A second detail; the outline is still not shown",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B04",
+      "role": "reveal",
+      "start_frame": 150,
+      "frames": 100,
+      "end_frame": 250,
+      "tc_in": "00:00:06:00",
+      "tc_out": "00:00:10:00",
+      "seconds": 4.0,
+      "shot": {
+        "size": "WS",
+        "move": "slow-push",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "Vessa K1 revealed whole, alone, on a controlled ground",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "match-cut"
+    },
+    {
+      "id": "B05",
+      "role": "feature",
+      "start_frame": 250,
+      "frames": 88,
+      "end_frame": 338,
+      "tc_in": "00:00:10:00",
+      "tc_out": "00:00:13:13",
+      "seconds": 3.52,
+      "shot": {
+        "size": "CU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "70-100 mm",
+        "light": "Side key with a thin rim so moving parts separate from the body"
+      },
+      "visual": "The gooseneck lays a thread of water exactly where the hand points, one complete cycle of the action, start to rest",
+      "super": "A thread, not a splash",
+      "feature": "spout",
+      "proof": "The whole action in one unbroken take, with its real sound",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B06",
+      "role": "feature",
+      "start_frame": 338,
+      "frames": 88,
+      "end_frame": 426,
+      "tc_in": "00:00:13:13",
+      "tc_out": "00:00:17:01",
+      "seconds": 3.52,
+      "shot": {
+        "size": "ECU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "90-100 mm macro",
+        "light": "Narrow source from the side so the dial, key or switch casts a short shadow; expose for any display first"
+      },
+      "visual": "The dial clicks to 93 degrees and the reading holds: a finger, the control and its response in one frame",
+      "super": "Holds 93 degrees",
+      "feature": "hold",
+      "proof": "The touch, the click and the changed reading in one take",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B07",
+      "role": "feature",
+      "start_frame": 426,
+      "frames": 87,
+      "end_frame": 513,
+      "tc_in": "00:00:17:01",
+      "tc_out": "00:00:20:13",
+      "seconds": 3.48,
+      "shot": {
+        "size": "ECU",
+        "move": "slide",
+        "speed": "slow",
+        "lens": "90-100 mm macro",
+        "light": "Large soft source seen at a grazing angle; the highlight must travel across the surface as the camera moves"
+      },
+      "visual": "Raking light travels across the brushed steel shoulder and the walnut grip",
+      "super": "",
+      "feature": "steel",
+      "proof": "Texture that changes as the light moves; no overlay text needed",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B08",
+      "role": "moment",
+      "start_frame": 513,
+      "frames": 75,
+      "end_frame": 588,
+      "tc_in": "00:00:20:13",
+      "tc_out": "00:00:23:13",
+      "seconds": 3.0,
+      "shot": {
+        "size": "MS",
+        "move": "tracking",
+        "speed": "normal",
+        "lens": "35-50 mm"
+      },
+      "visual": "Vessa K1 in use by a person, motivated daylight",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B09",
+      "role": "hero",
+      "start_frame": 588,
+      "frames": 62,
+      "end_frame": 650,
+      "tc_in": "00:00:23:13",
+      "tc_out": "00:00:26:00",
+      "seconds": 2.48,
+      "shot": {
+        "size": "CU",
+        "move": "slow-orbit",
+        "speed": "slow",
+        "lens": "85-100 mm"
+      },
+      "visual": "Three-quarter hero of Vessa K1, the most beautiful frame of the film",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B10",
+      "role": "endcard",
+      "start_frame": 650,
+      "frames": 100,
+      "end_frame": 750,
+      "tc_in": "00:00:26:00",
+      "tc_out": "00:00:30:00",
+      "seconds": 4.0,
+      "shot": {
+        "size": "WS",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "End card: Vessa lockup, Vessa K1 at rest, call to action",
+      "super": "Pour it properly. See it at vessa.example",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut"
+    }
+  ],
+  "legal_supers": [
+    {
+      "text": "Holds within 1 degree for 30 minutes in a 20 degree room.",
+      "feature": "hold",
+      "significant": false,
+      "lines": 1,
+      "start_frame": 338,
+      "end_frame": 493
+    }
+  ],
+  "audio": [
+    {
+      "type": "audio window: music, voice and effects",
+      "start_frame": 0,
+      "end_frame": 750
+    }
+  ],
+  "notes": [
+    "Features left out at this length: base, quiet.",
+    "Claim only, not filmed (copy and legal): loved."
+  ]
+}

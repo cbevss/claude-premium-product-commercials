@@ -1,0 +1,234 @@
+{
+  "about": "Beat templates per structure and duration. seconds in each list sum to the duration; beatsheet.py converts them to frames. asl_band_s and product_by_s are editorial heuristics used by validate_sheet.py, not measured optima.",
+  "structures": {
+    "hero-reveal": {
+      "label": "Hero reveal",
+      "best_for": "A physical product or a redesign where the object itself is the news and the audience does not need the problem explained.",
+      "avoid_when": "The product is unfamiliar as a category, or its value is invisible (security, background automation).",
+      "asl_band_s": [1.5, 4.0],
+      "product_by_s": 2.0,
+      "order": ["tease", "reveal", "hero", "endcard"],
+      "max_features": {"6": 1, "15": 2, "30": 3, "60": 5},
+      "durations": {
+        "6": [
+          {"role": "tease", "seconds": 1.0, "size": "ECU", "move": "slide", "visual": "Raking light crosses the maker's mark on {product}", "shows_product": true, "shows_brand": true, "speed": "slow"},
+          {"role": "reveal", "seconds": 1.25, "size": "MS", "move": "slow-push", "visual": "{product} comes out of darkness as the key light wipes on", "shows_product": true, "shows_brand": false, "transition_in": "match-cut"},
+          {"role": "hero", "seconds": 1.5, "size": "CU", "move": "slow-orbit", "visual": "Three-quarter hero of {product}: one clean highlight runs the length of the form", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 2.25, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "15": [
+          {"role": "tease", "seconds": 1.75, "size": "ECU", "move": "slide", "visual": "Raking light crosses a material edge of {product}; the whole object is withheld", "shows_product": true, "shows_brand": true, "speed": "slow"},
+          {"role": "tease", "seconds": 1.25, "size": "ECU", "move": "rack-focus", "visual": "Second detail: a control, seam or texture of {product}", "shows_product": true, "shows_brand": false},
+          {"role": "reveal", "seconds": 2.5, "size": "MS", "move": "slow-push", "visual": "{product} comes out of darkness as the key light wipes on", "shows_product": true, "shows_brand": false, "transition_in": "match-cut"},
+          {"role": "feature", "seconds": 2.25, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.25, "size": "MCU", "move": "slow-orbit", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "hero", "seconds": 2.0, "size": "CU", "move": "slow-pull", "visual": "Three-quarter hero of {product} with generous empty space on one side", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 3.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "30": [
+          {"role": "hook", "seconds": 2.0, "size": "ECU", "move": "locked", "visual": "One tactile event on {product} (a click, a pour, a hinge) with its true sound", "shows_product": true, "shows_brand": true, "speed": "slow"},
+          {"role": "tease", "seconds": 2.0, "size": "ECU", "move": "slide", "visual": "Raking light crosses a material edge of {product}", "shows_product": true, "shows_brand": false, "speed": "slow"},
+          {"role": "tease", "seconds": 2.0, "size": "ECU", "move": "rack-focus", "visual": "A second detail; the outline is still not shown", "shows_product": true, "shows_brand": false},
+          {"role": "reveal", "seconds": 4.0, "size": "WS", "move": "slow-push", "visual": "{product} revealed whole, alone, on a controlled ground", "shows_product": true, "shows_brand": false, "transition_in": "match-cut"},
+          {"role": "feature", "seconds": 3.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "MCU", "move": "slow-orbit", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "TOP", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.0, "size": "MS", "move": "tracking", "visual": "{product} in use by a person, motivated daylight", "shows_product": true, "shows_brand": false},
+          {"role": "hero", "seconds": 2.5, "size": "CU", "move": "slow-orbit", "visual": "Three-quarter hero of {product}, the most beautiful frame of the film", "shows_product": true, "shows_brand": false, "speed": "slow"},
+          {"role": "endcard", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "60": [
+          {"role": "hook", "seconds": 3.0, "size": "ECU", "move": "locked", "visual": "One tactile event on {product} with its true sound", "shows_product": true, "shows_brand": true, "speed": "slow"},
+          {"role": "tease", "seconds": 3.0, "size": "ECU", "move": "slide", "visual": "Raking light crosses a material edge of {product}", "shows_product": true, "shows_brand": false, "speed": "slow"},
+          {"role": "tease", "seconds": 2.5, "size": "ECU", "move": "rack-focus", "visual": "A second detail; the outline is still not shown", "shows_product": true, "shows_brand": false},
+          {"role": "tease", "seconds": 2.5, "size": "CU", "move": "tilt", "visual": "The longest line of {product}, traced by a single highlight", "shows_product": true, "shows_brand": false},
+          {"role": "reveal", "seconds": 5.0, "size": "WS", "move": "slow-push", "visual": "{product} revealed whole, alone, on a controlled ground", "shows_product": true, "shows_brand": false, "transition_in": "match-cut"},
+          {"role": "moment", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "The room or place {product} belongs in, held still", "shows_product": true, "shows_brand": false},
+          {"role": "feature", "seconds": 4.0, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 4.0, "size": "MCU", "move": "slow-orbit", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "TOP", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "ECU", "move": "rack-focus", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 4.5, "size": "MS", "move": "tracking", "visual": "{product} in use by a person, motivated daylight", "shows_product": true, "shows_brand": false},
+          {"role": "moment", "seconds": 3.5, "size": "CU", "move": "locked", "visual": "The person's hands and reaction; no performance to camera", "shows_product": true, "shows_brand": false},
+          {"role": "proof", "seconds": 4.0, "size": "MCU", "move": "locked", "visual": "The result of using {product}, shown not stated: {outcome}", "shows_product": true, "shows_brand": false},
+          {"role": "hero", "seconds": 4.5, "size": "CU", "move": "slow-orbit", "visual": "Three-quarter hero of {product}, the most beautiful frame of the film", "shows_product": true, "shows_brand": false, "speed": "slow"},
+          {"role": "endcard", "seconds": 5.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ]
+      }
+    },
+    "problem-solution": {
+      "label": "Problem to solution",
+      "best_for": "A product whose value is relief: apps, SaaS tools, anything that removes friction the viewer already feels.",
+      "avoid_when": "The problem would have to be exaggerated to be seen, or the brand cannot be associated with frustration.",
+      "asl_band_s": [1.5, 4.0],
+      "product_by_s": 10.0,
+      "order": ["problem", "reveal", "proof", "endcard"],
+      "max_features": {"6": 1, "15": 2, "30": 3, "60": 5},
+      "durations": {
+        "6": [
+          {"role": "problem", "seconds": 1.5, "size": "CU", "move": "locked", "visual": "{problem}", "shows_product": false, "shows_brand": false},
+          {"role": "reveal", "seconds": 2.25, "size": "UI", "move": "screen-zoom", "visual": "{product} answers it in one visible action", "shows_product": true, "shows_brand": true, "transition_in": "match-cut"},
+          {"role": "endcard", "seconds": 2.25, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "15": [
+          {"role": "problem", "seconds": 2.0, "size": "CU", "move": "handheld", "visual": "{problem}", "shows_product": false, "shows_brand": false},
+          {"role": "tension", "seconds": 1.25, "size": "ECU", "move": "locked", "visual": "The cost of it: the clock, the pile, the face", "shows_product": false, "shows_brand": false},
+          {"role": "reveal", "seconds": 2.25, "size": "MS", "move": "slow-push", "visual": "{product} enters; the frame becomes still and ordered", "shows_product": true, "shows_brand": true, "transition_in": "match-cut"},
+          {"role": "feature", "seconds": 2.5, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.25, "size": "CU", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "proof", "seconds": 1.75, "size": "CU", "move": "locked", "visual": "{outcome}", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 3.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "30": [
+          {"role": "hook", "seconds": 2.0, "size": "CU", "move": "locked", "visual": "The sharpest single image of the problem: {problem}; the brand's sonic mark plays under it", "shows_product": false, "shows_brand": true},
+          {"role": "problem", "seconds": 3.0, "size": "MS", "move": "handheld", "visual": "{problem}, seen wider with the person in it", "shows_product": false, "shows_brand": false},
+          {"role": "tension", "seconds": 2.0, "size": "ECU", "move": "locked", "visual": "It gets worse; sound builds then stops", "shows_product": false, "shows_brand": false},
+          {"role": "reveal", "seconds": 3.5, "size": "MS", "move": "slow-push", "visual": "{product} enters; the frame becomes still and ordered", "shows_product": true, "shows_brand": true, "transition_in": "match-cut"},
+          {"role": "feature", "seconds": 3.5, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "CU", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "proof", "seconds": 3.0, "size": "CU", "move": "locked", "visual": "Same composition as the opening, now resolved: {outcome}", "shows_product": true, "shows_brand": false, "transition_in": "match-cut"},
+          {"role": "payoff", "seconds": 2.0, "size": "MCU", "move": "slow-push", "visual": "The person gets the time or calm back", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "60": [
+          {"role": "hook", "seconds": 2.5, "size": "CU", "move": "locked", "visual": "The sharpest single image of the problem: {problem}; the brand's sonic mark plays under it", "shows_product": false, "shows_brand": true},
+          {"role": "problem", "seconds": 3.0, "size": "MS", "move": "handheld", "visual": "{problem}, seen wider with the person in it", "shows_product": false, "shows_brand": false},
+          {"role": "problem", "seconds": 2.0, "size": "CU", "move": "handheld", "visual": "A second instance of the same problem, different day", "shows_product": false, "shows_brand": false},
+          {"role": "tension", "seconds": 2.5, "size": "ECU", "move": "locked", "visual": "It gets worse; sound builds", "shows_product": false, "shows_brand": false},
+          {"role": "reveal", "seconds": 6.0, "size": "MS", "move": "slow-push", "visual": "{product} enters; the frame becomes still and ordered", "shows_product": true, "shows_brand": true, "transition_in": "match-cut"},
+          {"role": "feature", "seconds": 4.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "CU", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 4.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 3.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 4.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "proof", "seconds": 4.5, "size": "CU", "move": "locked", "visual": "Same composition as the opening, now resolved: {outcome}", "shows_product": true, "shows_brand": false, "transition_in": "match-cut"},
+          {"role": "moment", "seconds": 5.0, "size": "MS", "move": "tracking", "visual": "A second person or team using {product} without instruction", "shows_product": true, "shows_brand": false},
+          {"role": "moment", "seconds": 3.5, "size": "TOP", "move": "locked", "visual": "{product} left in place and still doing its work", "shows_product": true, "shows_brand": false},
+          {"role": "payoff", "seconds": 4.5, "size": "WS", "move": "slow-pull", "visual": "What the time or calm is used for", "shows_product": true, "shows_brand": false},
+          {"role": "hero", "seconds": 3.0, "size": "CU", "move": "locked", "visual": "{product} hero frame", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 4.5, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ]
+      }
+    },
+    "feature-montage": {
+      "label": "Feature montage",
+      "best_for": "A known category or an existing customer base, where several concrete improvements are the news.",
+      "avoid_when": "No single feature can be read in under two seconds, or there is one big idea that deserves the whole film.",
+      "asl_band_s": [1.0, 3.0],
+      "product_by_s": 1.0,
+      "order": ["hook", "feature", "endcard"],
+      "max_features": {"6": 2, "15": 5, "30": 9, "60": 15},
+      "durations": {
+        "6": [
+          {"role": "hook", "seconds": 1.0, "size": "ECU", "move": "locked", "visual": "{product} detail hits frame on the first beat", "shows_product": true, "shows_brand": true},
+          {"role": "feature", "seconds": 1.5, "size": "CU", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 1.25, "size": "MCU", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "endcard", "seconds": 2.25, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "15": [
+          {"role": "hook", "seconds": 1.5, "size": "ECU", "move": "locked", "visual": "{product} detail hits frame on the first beat", "shows_product": true, "shows_brand": true},
+          {"role": "feature", "seconds": 2.0, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 1.75, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 1.75, "size": "TOP", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 1.75, "size": "MCU", "move": "slow-orbit", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 1.75, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "hero", "seconds": 1.5, "size": "CU", "move": "locked", "visual": "{product} hero frame; the montage stops moving", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 3.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "30": [
+          {"role": "hook", "seconds": 2.0, "size": "ECU", "move": "locked", "visual": "{product} detail hits frame on the first beat", "shows_product": true, "shows_brand": true},
+          {"role": "feature", "seconds": 2.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "TOP", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "MCU", "move": "slow-orbit", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.0, "size": "MS", "move": "tracking", "visual": "Breath: {product} in use, one unhurried shot", "shows_product": true, "shows_brand": false},
+          {"role": "feature", "seconds": 2.0, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "TOP", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "MCU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "ECU", "move": "rack-focus", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "hero", "seconds": 2.5, "size": "CU", "move": "slow-push", "visual": "{product} hero frame; the montage stops moving", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "60": [
+          {"role": "hook", "seconds": 2.5, "size": "ECU", "move": "locked", "visual": "{product} detail hits frame on the first beat", "shows_product": true, "shows_brand": true},
+          {"role": "feature", "seconds": 2.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.5, "size": "TOP", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "MCU", "move": "slow-orbit", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 4.0, "size": "MS", "move": "tracking", "visual": "Breath: {product} in use", "shows_product": true, "shows_brand": false},
+          {"role": "feature", "seconds": 2.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "ECU", "move": "rack-focus", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.5, "size": "MCU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "Breath: the place {product} belongs in", "shows_product": true, "shows_brand": false},
+          {"role": "feature", "seconds": 2.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "UI", "move": "screen-zoom", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.5, "size": "TOP", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.0, "size": "MCU", "move": "slow-orbit", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "feature", "seconds": 2.5, "size": "CU", "move": "slide", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "payoff", "seconds": 5.0, "size": "MS", "move": "slow-push", "visual": "{outcome}", "shows_product": true, "shows_brand": false},
+          {"role": "tension", "seconds": 2.0, "size": "ECU", "move": "locked", "visual": "Stop-down: everything goes quiet on one detail", "shows_product": true, "shows_brand": false},
+          {"role": "feature", "seconds": 2.0, "size": "CU", "move": "locked", "visual": "{feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "hero", "seconds": 4.0, "size": "CU", "move": "slow-orbit", "visual": "{product} hero frame; the montage stops moving", "shows_product": true, "shows_brand": false, "speed": "slow"},
+          {"role": "endcard", "seconds": 5.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ]
+      }
+    },
+    "day-in-the-life": {
+      "label": "Day in the life",
+      "best_for": "A product that earns its place by recurring through someone's day: wearables, home objects, habit and utility apps.",
+      "avoid_when": "The spot is 6 seconds (there is no day in 6 seconds), or the product is used once.",
+      "asl_band_s": [1.5, 4.0],
+      "product_by_s": 5.0,
+      "order": ["moment", "payoff", "endcard"],
+      "max_features": {"6": 1, "15": 3, "30": 6, "60": 10},
+      "durations": {
+        "6": [
+          {"role": "moment", "seconds": 1.75, "size": "CU", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": true, "feature_slot": true},
+          {"role": "payoff", "seconds": 1.75, "size": "MS", "move": "locked", "visual": "The same person later, the same light family: {outcome}", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 2.5, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "15": [
+          {"role": "hook", "seconds": 1.5, "size": "CU", "move": "locked", "visual": "First light; an ordinary gesture that reaches for {product}", "shows_product": true, "shows_brand": true},
+          {"role": "moment", "seconds": 2.5, "size": "MS", "move": "tracking", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 2.5, "size": "CU", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 2.5, "size": "MCU", "move": "slide", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "payoff", "seconds": 3.0, "size": "WS", "move": "slow-pull", "visual": "Evening: {outcome}", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 3.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "30": [
+          {"role": "hook", "seconds": 2.5, "size": "CU", "move": "locked", "visual": "First light; an ordinary gesture that reaches for {product}", "shows_product": true, "shows_brand": true},
+          {"role": "moment", "seconds": 3.5, "size": "MS", "move": "tracking", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.0, "size": "CU", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "WS", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.0, "size": "UI", "move": "screen-zoom", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "MCU", "move": "slide", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.0, "size": "CU", "move": "rack-focus", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "payoff", "seconds": 4.0, "size": "WS", "move": "slow-pull", "visual": "Evening: {outcome}", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ],
+        "60": [
+          {"role": "hook", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "The place before anyone is in it, first light", "shows_product": false, "shows_brand": false},
+          {"role": "moment", "seconds": 3.5, "size": "CU", "move": "locked", "visual": "An ordinary gesture that reaches for {product}", "shows_product": true, "shows_brand": true},
+          {"role": "moment", "seconds": 4.0, "size": "MS", "move": "tracking", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "CU", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "ECU", "move": "rack-focus", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 4.0, "size": "WS", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "UI", "move": "screen-zoom", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "tension", "seconds": 3.5, "size": "MS", "move": "handheld", "visual": "The day goes slightly wrong, as days do", "shows_product": false, "shows_brand": false},
+          {"role": "moment", "seconds": 4.0, "size": "CU", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "MCU", "move": "slide", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "MS", "move": "tracking", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "moment", "seconds": 3.5, "size": "TOP", "move": "locked", "visual": "{moment}. {feature}", "shows_product": true, "shows_brand": false, "feature_slot": true},
+          {"role": "payoff", "seconds": 6.0, "size": "WS", "move": "slow-pull", "visual": "Evening: {outcome}", "shows_product": true, "shows_brand": false, "speed": "slow"},
+          {"role": "hero", "seconds": 5.0, "size": "CU", "move": "locked", "visual": "{product} at rest where it lives", "shows_product": true, "shows_brand": false},
+          {"role": "endcard", "seconds": 5.0, "size": "WS", "move": "locked", "visual": "End card: {brand} lockup, {product} at rest, call to action", "shows_product": true, "shows_brand": true, "super": "{tagline} {cta}"}
+        ]
+      }
+    }
+  }
+}

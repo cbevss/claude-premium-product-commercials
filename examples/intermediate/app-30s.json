@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Pantry Finch",
+    "category": "app"
+  },
+  "brand": {
+    "name": "Pantry Finch",
+    "cta": "Try Pantry Finch"
+  },
+  "structure": "problem-solution",
+  "duration_s": 30,
+  "fps": "25",
+  "frame_count_policy": "nominal",
+  "total_frames": 750,
+  "market": "uk",
+  "start_timecode": "10:00:00:00",
+  "beats": [
+    {
+      "id": "B01",
+      "role": "hook",
+      "start_frame": 0,
+      "frames": 50,
+      "end_frame": 50,
+      "tc_in": "10:00:00:00",
+      "tc_out": "10:00:02:00",
+      "seconds": 2.0,
+      "shot": {
+        "size": "CU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "The sharpest single image of the problem: A full fridge, door held open, and nothing decided; the brand's sonic mark plays under it",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": true,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B02",
+      "role": "problem",
+      "start_frame": 50,
+      "frames": 75,
+      "end_frame": 125,
+      "tc_in": "10:00:02:00",
+      "tc_out": "10:00:05:00",
+      "seconds": 3.0,
+      "shot": {
+        "size": "MS",
+        "move": "handheld",
+        "speed": "normal",
+        "lens": "35-50 mm"
+      },
+      "visual": "A full fridge, door held open, and nothing decided, seen wider with the person in it",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B03",
+      "role": "tension",
+      "start_frame": 125,
+      "frames": 50,
+      "end_frame": 175,
+      "tc_in": "10:00:05:00",
+      "tc_out": "10:00:07:00",
+      "seconds": 2.0,
+      "shot": {
+        "size": "ECU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "90-100 mm macro"
+      },
+      "visual": "It gets worse; sound builds then stops",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B04",
+      "role": "reveal",
+      "start_frame": 175,
+      "frames": 88,
+      "end_frame": 263,
+      "tc_in": "10:00:07:00",
+      "tc_out": "10:00:10:13",
+      "seconds": 3.52,
+      "shot": {
+        "size": "MS",
+        "move": "slow-push",
+        "speed": "normal",
+        "lens": "35-50 mm"
+      },
+      "visual": "Pantry Finch enters; the frame becomes still and ordered",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "match-cut"
+    },
+    {
+      "id": "B05",
+      "role": "feature",
+      "start_frame": 263,
+      "frames": 88,
+      "end_frame": 351,
+      "tc_in": "10:00:10:13",
+      "tc_out": "10:00:14:01",
+      "seconds": 3.52,
+      "shot": {
+        "size": "UI",
+        "move": "screen-zoom",
+        "speed": "normal",
+        "lens": "screen capture",
+        "light": "Screen content at native resolution; match white point to the surrounding shots"
+      },
+      "visual": "One photo of a shelf becomes a list of ingredients: one action and its result",
+      "super": "One photo",
+      "feature": "scan",
+      "proof": "The real interface, one action and one visible consequence",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B06",
+      "role": "feature",
+      "start_frame": 351,
+      "frames": 87,
+      "end_frame": 438,
+      "tc_in": "10:00:14:01",
+      "tc_out": "10:00:17:13",
+      "seconds": 3.48,
+      "shot": {
+        "size": "UI",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "screen capture",
+        "light": "Screen content at native resolution"
+      },
+      "visual": "Three dinners assemble from the list: nobody touches anything and the finished result appears",
+      "super": "Three dinners",
+      "feature": "plan",
+      "proof": "Show the before state, hands away, then the after state",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B07",
+      "role": "feature",
+      "start_frame": 438,
+      "frames": 87,
+      "end_frame": 525,
+      "tc_in": "10:00:17:13",
+      "tc_out": "10:00:21:00",
+      "seconds": 3.48,
+      "shot": {
+        "size": "MCU",
+        "move": "slow-push",
+        "speed": "normal",
+        "lens": "50 mm",
+        "light": "Motivated daylight, soft, from one side"
+      },
+      "visual": "The spinach about to turn goes into tonight's pan",
+      "super": "Uses it first",
+      "feature": "use-first",
+      "proof": "A person behaving, not performing: the result visible in what they do next",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B08",
+      "role": "proof",
+      "start_frame": 525,
+      "frames": 75,
+      "end_frame": 600,
+      "tc_in": "10:00:21:00",
+      "tc_out": "10:00:24:00",
+      "seconds": 3.0,
+      "shot": {
+        "size": "CU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "Same composition as the opening, now resolved: Plates on the table while it is still light",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "match-cut"
+    },
+    {
+      "id": "B09",
+      "role": "payoff",
+      "start_frame": 600,
+      "frames": 50,
+      "end_frame": 650,
+      "tc_in": "10:00:24:00",
+      "tc_out": "10:00:26:00",
+      "seconds": 2.0,
+      "shot": {
+        "size": "MCU",
+        "move": "slow-push",
+        "speed": "normal",
+        "lens": "50-85 mm"
+      },
+      "visual": "The person gets the time or calm back",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B10",
+      "role": "endcard",
+      "start_frame": 650,
+      "frames": 100,
+      "end_frame": 750,
+      "tc_in": "10:00:26:00",
+      "tc_out": "10:00:30:00",
+      "seconds": 4.0,
+      "shot": {
+        "size": "WS",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "35 mm"
+      },
+      "visual": "End card: Pantry Finch lockup, Pantry Finch at rest, call to action",
+      "super": "Dinner is already here. Try Pantry Finch",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut"
+    }
+  ],
+  "legal_supers": [
+    {
+      "text": "Recognition covers common packaged and fresh foods. Check allergens yourself.",
+      "feature": "scan",
+      "significant": true,
+      "lines": 1,
+      "start_frame": 263,
+      "end_frame": 453
+    }
+  ],
+  "audio": [
+    {
+      "type": "audio window: music, voice and effects",
+      "start_frame": 6,
+      "end_frame": 744
+    }
+  ],
+  "notes": [
+    "Features left out at this length: share.",
+    "Claim only, not filmed (copy and legal): love."
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Ledgerwren",
+    "category": "saas"
+  },
+  "brand": {
+    "name": "Ledgerwren",
+    "cta": "Book a demo"
+  },
+  "structure": "problem-solution",
+  "duration_s": 60,
+  "fps": "30000/1001",
+  "frame_count_policy": "nominal",
+  "total_frames": 1800,
+  "market": "us",
+  "start_timecode": "00:00:00:00",
+  "beats": [
+    {
+      "id": "B01",
+      "role": "hook",
+      "start_frame": 0,
+      "frames": 75,
+      "end_frame": 75,
+      "tc_in": "00:00:00;00",
+      "tc_out": "00:00:02;15",
+      "seconds": 2.502,
+      "shot": {
+        "size": "CU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "The sharpest single image of the problem: Nine spreadsheets open and the office lights on a timer clicking off; the brand's sonic mark plays under it",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": true,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B02",
+      "role": "problem",
+      "start_frame": 75,
+      "frames": 90,
+      "end_frame": 165,
+      "tc_in": "00:00:02;15",
+      "tc_out": "00:00:05;15",
+      "seconds": 3.003,
+      "shot": {
+        "size": "MS",
+        "move": "handheld",
+        "speed": "normal",
+        "lens": "35-50 mm"
+      },
+      "visual": "Nine spreadsheets open and the office lights on a timer clicking off, seen wider with the person in it",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B03",
+      "role": "problem",
+      "start_frame": 165,
+      "frames": 60,
+      "end_frame": 225,
+      "tc_in": "00:00:05;15",
+      "tc_out": "00:00:07;15",
+      "seconds": 2.002,
+      "shot": {
+        "size": "CU",
+        "move": "handheld",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "A second instance of the same problem, different day",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B04",
+      "role": "tension",
+      "start_frame": 225,
+      "frames": 75,
+      "end_frame": 300,
+      "tc_in": "00:00:07;15",
+      "tc_out": "00:00:10;00",
+      "seconds": 2.502,
+      "shot": {
+        "size": "ECU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "90-100 mm macro"
+      },
+      "visual": "It gets worse; sound builds",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B05",
+      "role": "reveal",
+      "start_frame": 300,
+      "frames": 180,
+      "end_frame": 480,
+      "tc_in": "00:00:10;00",
+      "tc_out": "00:00:16;00",
+      "seconds": 6.006,
+      "shot": {
+        "size": "MS",
+        "move": "slow-push",
+        "speed": "normal",
+        "lens": "35-50 mm"
+      },
+      "visual": "Ledgerwren enters; the frame becomes still and ordered",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "match-cut"
+    },
+    {
+      "id": "B06",
+      "role": "feature",
+      "start_frame": 480,
+      "frames": 120,
+      "end_frame": 600,
+      "tc_in": "00:00:16;00",
+      "tc_out": "00:00:20;00",
+      "seconds": 4.004,
+      "shot": {
+        "size": "UI",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "screen capture",
+        "light": "Screen content at native resolution"
+      },
+      "visual": "Bank lines pair with ledger entries down the screen: nobody touches anything and the finished result appears",
+      "super": "Matched for you",
+      "feature": "match",
+      "proof": "Show the before state, hands away, then the after state",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B07",
+      "role": "feature",
+      "start_frame": 600,
+      "frames": 105,
+      "end_frame": 705,
+      "tc_in": "00:00:20;00",
+      "tc_out": "00:00:23;15",
+      "seconds": 3.503,
+      "shot": {
+        "size": "UI",
+        "move": "screen-zoom",
+        "speed": "normal",
+        "lens": "screen capture",
+        "light": "Screen content at native resolution; match white point to the surrounding shots"
+      },
+      "visual": "The one unmatched line lifts to the top: one action and its result",
+      "super": "One to check",
+      "feature": "flag",
+      "proof": "The real interface, one action and one visible consequence",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B08",
+      "role": "feature",
+      "start_frame": 705,
+      "frames": 120,
+      "end_frame": 825,
+      "tc_in": "00:00:23;15",
+      "tc_out": "00:00:27;15",
+      "seconds": 4.004,
+      "shot": {
+        "size": "UI",
+        "move": "screen-zoom",
+        "speed": "normal",
+        "lens": "screen capture",
+        "light": "Screen content at native resolution"
+      },
+      "visual": "A reviewer signs off a line while the preparer works on the next: a second person's change arrives while the first is working",
+      "super": "Signed as you go",
+      "feature": "approve",
+      "proof": "Two named cursors or two devices changing the same object",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B09",
+      "role": "feature",
+      "start_frame": 825,
+      "frames": 105,
+      "end_frame": 930,
+      "tc_in": "00:00:27;15",
+      "tc_out": "00:00:31;00",
+      "seconds": 3.503,
+      "shot": {
+        "size": "TOP",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "50 mm",
+        "light": "Even soft top light"
+      },
+      "visual": "A journal posted here appears in the accounting system: the two things meet and one visibly updates the other",
+      "super": "",
+      "feature": "sync",
+      "proof": "Cause on one side of frame, effect on the other, in the same shot",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B10",
+      "role": "feature",
+      "start_frame": 930,
+      "frames": 120,
+      "end_frame": 1050,
+      "tc_in": "00:00:31;00",
+      "tc_out": "00:00:35;00",
+      "seconds": 4.004,
+      "shot": {
+        "size": "MCU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "50-85 mm",
+        "light": "Calm, low-contrast; the absence of drama is the point"
+      },
+      "visual": "The consequence of an audit trail nobody has to assemble, seen in what does not happen",
+      "super": "Every change logged",
+      "feature": "trail",
+      "proof": "Show the behaviour it permits; name the mechanism in a short super",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B11",
+      "role": "proof",
+      "start_frame": 1050,
+      "frames": 135,
+      "end_frame": 1185,
+      "tc_in": "00:00:35;00",
+      "tc_out": "00:00:39;15",
+      "seconds": 4.505,
+      "shot": {
+        "size": "CU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "Same composition as the opening, now resolved: The controller shuts the laptop at five and the desk lamp goes out",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "match-cut"
+    },
+    {
+      "id": "B12",
+      "role": "moment",
+      "start_frame": 1185,
+      "frames": 150,
+      "end_frame": 1335,
+      "tc_in": "00:00:39;15",
+      "tc_out": "00:00:44;15",
+      "seconds": 5.005,
+      "shot": {
+        "size": "MS",
+        "move": "tracking",
+        "speed": "normal",
+        "lens": "35-50 mm"
+      },
+      "visual": "A second person or team using Ledgerwren without instruction",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B13",
+      "role": "moment",
+      "start_frame": 1335,
+      "frames": 105,
+      "end_frame": 1440,
+      "tc_in": "00:00:44;15",
+      "tc_out": "00:00:48;00",
+      "seconds": 3.503,
+      "shot": {
+        "size": "TOP",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "50 mm"
+      },
+      "visual": "Ledgerwren left in place and still doing its work",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B14",
+      "role": "payoff",
+      "start_frame": 1440,
+      "frames": 135,
+      "end_frame": 1575,
+      "tc_in": "00:00:48;00",
+      "tc_out": "00:00:52;15",
+      "seconds": 4.505,
+      "shot": {
+        "size": "WS",
+        "move": "slow-pull",
+        "speed": "normal",
+        "lens": "35 mm"
+      },
+      "visual": "What the time or calm is used for",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B15",
+      "role": "hero",
+      "start_frame": 1575,
+      "frames": 90,
+      "end_frame": 1665,
+      "tc_in": "00:00:52;15",
+      "tc_out": "00:00:55;15",
+      "seconds": 3.003,
+      "shot": {
+        "size": "CU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "Ledgerwren hero frame",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B16",
+      "role": "endcard",
+      "start_frame": 1665,
+      "frames": 135,
+      "end_frame": 1800,
+      "tc_in": "00:00:55;15",
+      "tc_out": "00:01:00;02",
+      "seconds": 4.505,
+      "shot": {
+        "size": "WS",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "35 mm"
+      },
+      "visual": "End card: Ledgerwren lockup, Ledgerwren at rest, call to action",
+      "super": "Close the month, go home. Book a demo",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut"
+    }
+  ],
+  "legal_supers": [
+    {
+      "text": "Automatic matching depends on bank feed quality.",
+      "feature": "match",
+      "significant": false,
+      "lines": 1,
+      "start_frame": 480,
+      "end_frame": 630
+    }
+  ],
+  "audio": [
+    {
+      "type": "audio window: music, voice and effects",
+      "start_frame": 0,
+      "end_frame": 1800
+    }
+  ],
+  "notes": [
+    "Claim only, not filmed (copy and legal): fast."
+  ]
+}

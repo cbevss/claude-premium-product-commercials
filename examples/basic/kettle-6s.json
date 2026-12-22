@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Vessa K1",
+    "category": "hardware"
+  },
+  "brand": {
+    "name": "Vessa",
+    "cta": "See it at vessa.example"
+  },
+  "structure": "hero-reveal",
+  "duration_s": 6,
+  "fps": "25",
+  "frame_count_policy": "nominal",
+  "total_frames": 150,
+  "market": "online",
+  "start_timecode": "00:00:00:00",
+  "beats": [
+    {
+      "id": "B01",
+      "role": "tease",
+      "start_frame": 0,
+      "frames": 25,
+      "end_frame": 25,
+      "tc_in": "00:00:00:00",
+      "tc_out": "00:00:01:00",
+      "seconds": 1.0,
+      "shot": {
+        "size": "ECU",
+        "move": "slide",
+        "speed": "slow",
+        "lens": "90-100 mm macro"
+      },
+      "visual": "Raking light crosses the maker's mark on Vessa K1",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B02",
+      "role": "reveal",
+      "start_frame": 25,
+      "frames": 31,
+      "end_frame": 56,
+      "tc_in": "00:00:01:00",
+      "tc_out": "00:00:02:06",
+      "seconds": 1.24,
+      "shot": {
+        "size": "MS",
+        "move": "slow-push",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "Vessa K1 comes out of darkness as the key light wipes on",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "match-cut"
+    },
+    {
+      "id": "B03",
+      "role": "hero",
+      "start_frame": 56,
+      "frames": 38,
+      "end_frame": 94,
+      "tc_in": "00:00:02:06",
+      "tc_out": "00:00:03:19",
+      "seconds": 1.52,
+      "shot": {
+        "size": "CU",
+        "move": "slow-orbit",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "Three-quarter hero of Vessa K1: one clean highlight runs the length of the form",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B04",
+      "role": "endcard",
+      "start_frame": 94,
+      "frames": 56,
+      "end_frame": 150,
+      "tc_in": "00:00:03:19",
+      "tc_out": "00:00:06:00",
+      "seconds": 2.24,
+      "shot": {
+        "size": "WS",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "End card: Vessa lockup, Vessa K1 at rest, call to action",
+      "super": "Pour it properly. See it at vessa.example",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut"
+    }
+  ],
+  "legal_supers": [],
+  "audio": [
+    {
+      "type": "audio window: music, voice and effects",
+      "start_frame": 0,
+      "end_frame": 150
+    }
+  ],
+  "notes": [
+    "'hold' left out: its qualification needs 5.4 s, more than half of a 6 s spot.",
+    "Features left out at this length: spout, steel, base, quiet.",
+    "Claim only, not filmed (copy and legal): loved.",
+    "Legal super for 'hold' omitted because the claim is not in this cut."
+  ]
+}

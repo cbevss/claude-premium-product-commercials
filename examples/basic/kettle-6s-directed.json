@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Vessa K1",
+    "category": "hardware"
+  },
+  "brand": {
+    "name": "Vessa",
+    "cta": "See it at vessa.example"
+  },
+  "structure": "hero-reveal",
+  "duration_s": 6,
+  "fps": "25",
+  "frame_count_policy": "nominal",
+  "total_frames": 150,
+  "market": "online",
+  "start_timecode": "00:00:00:00",
+  "beats": [
+    {
+      "id": "B01",
+      "role": "tease",
+      "start_frame": 0,
+      "frames": 28,
+      "end_frame": 28,
+      "tc_in": "00:00:00:00",
+      "tc_out": "00:00:01:03",
+      "seconds": 1.12,
+      "shot": {
+        "size": "ECU",
+        "move": "slide",
+        "speed": "slow",
+        "lens": "90-100 mm macro",
+        "light": "One 30 x 120 cm strip behind and right, travelling left; everything else black"
+      },
+      "visual": "The walnut grip fills the lower two thirds; a line of light runs up the steel collar and finds the stamped Vessa mark",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut",
+      "sound": "A fingertip drawn along wood, no music"
+    },
+    {
+      "id": "B02",
+      "role": "reveal",
+      "start_frame": 28,
+      "frames": 31,
+      "end_frame": 59,
+      "tc_in": "00:00:01:03",
+      "tc_out": "00:00:02:09",
+      "seconds": 1.24,
+      "shot": {
+        "size": "MS",
+        "move": "slow-push",
+        "speed": "normal",
+        "lens": "85-100 mm",
+        "angle": "Three-quarter, 15 degrees above the lid",
+        "light": "The strip reaches its end position as a large soft key fades up from camera left"
+      },
+      "visual": "The whole kettle stands on dark oak, spout to frame left, steam just starting",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "match-cut",
+      "sound": "The dial's click lands on the cut; one low piano note"
+    },
+    {
+      "id": "B03",
+      "role": "hero",
+      "start_frame": 59,
+      "frames": 35,
+      "end_frame": 94,
+      "tc_in": "00:00:02:09",
+      "tc_out": "00:00:03:19",
+      "seconds": 1.4,
+      "shot": {
+        "size": "CU",
+        "move": "slow-orbit",
+        "speed": "normal",
+        "lens": "85-100 mm",
+        "angle": "Three-quarter, level with the spout",
+        "light": "Same key; a single highlight from lid to spout tip, handle side in shadow"
+      },
+      "visual": "A thread of water leaves the gooseneck and meets the coffee without a splash; the left third of frame is empty",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": false,
+      "transition_in": "cut",
+      "sound": "Water on coffee, close, music held"
+    },
+    {
+      "id": "B04",
+      "role": "endcard",
+      "start_frame": 94,
+      "frames": 56,
+      "end_frame": 150,
+      "tc_in": "00:00:03:19",
+      "tc_out": "00:00:06:00",
+      "seconds": 2.24,
+      "shot": {
+        "size": "WS",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm",
+        "light": "Key only, steam lit from behind"
+      },
+      "visual": "The kettle back on its base at frame right, the Vessa lockup and two lines of type at left",
+      "super": "Pour it properly. See it at vessa.example",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut",
+      "sound": "The kettle set down, then silence"
+    }
+  ],
+  "legal_supers": [],
+  "audio": [
+    {
+      "type": "audio window: music, voice and effects",
+      "start_frame": 0,
+      "end_frame": 150
+    }
+  ],
+  "notes": [
+    "'hold' left out: its qualification needs 5.4 s, more than half of a 6 s spot.",
+    "Features left out at this length: spout, steel, base, quiet.",
+    "Claim only, not filmed (copy and legal): loved.",
+    "Legal super for 'hold' omitted because the claim is not in this cut."
+  ]
+}

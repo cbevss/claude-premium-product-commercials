@@ -1,0 +1,16 @@
+{
+  "about": "Ledgerwren is a fictional month-end close tool.",
+  "product": {"name": "Ledgerwren", "category": "saas", "one_liner": "Closes the books with the reconciliation already done"},
+  "brand": {"name": "Ledgerwren", "tagline": "Close the month, go home.", "cta": "Book a demo"},
+  "problem": {"visual": "Nine spreadsheets open and the office lights on a timer clicking off"},
+  "outcome": {"visual": "The controller shuts the laptop at five and the desk lamp goes out"},
+  "features": [
+    {"id": "match", "type": "automation", "priority": 1, "proof": "demonstrable", "detail": "Bank lines pair with ledger entries down the screen", "super": "Matched for you"},
+    {"id": "flag", "type": "interface", "priority": 2, "proof": "demonstrable", "detail": "The one unmatched line lifts to the top", "super": "One to check"},
+    {"id": "approve", "type": "collaboration", "priority": 3, "proof": "demonstrable", "detail": "A reviewer signs off a line while the preparer works on the next", "super": "Signed as you go"},
+    {"id": "sync", "type": "integration", "priority": 4, "proof": "demonstrable", "detail": "A journal posted here appears in the accounting system"},
+    {"id": "trail", "type": "invisible", "priority": 5, "proof": "visible", "detail": "an audit trail nobody has to assemble", "super": "Every change logged"},
+    {"id": "fast", "type": "speed", "priority": 6, "proof": "claim", "detail": "Closes in half the time"}
+  ],
+  "legal_supers": [{"text": "Automatic matching depends on bank feed quality.", "feature": "match"}]
+}

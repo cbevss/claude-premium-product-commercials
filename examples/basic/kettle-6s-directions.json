@@ -1,0 +1,28 @@
+{
+  "beats": {
+    "B01": {
+      "frames": 28,
+      "visual": "The walnut grip fills the lower two thirds; a line of light runs up the steel collar and finds the stamped Vessa mark",
+      "light": "One 30 x 120 cm strip behind and right, travelling left; everything else black",
+      "sound": "A fingertip drawn along wood, no music"
+    },
+    "B02": {
+      "visual": "The whole kettle stands on dark oak, spout to frame left, steam just starting",
+      "angle": "Three-quarter, 15 degrees above the lid",
+      "light": "The strip reaches its end position as a large soft key fades up from camera left",
+      "sound": "The dial's click lands on the cut; one low piano note"
+    },
+    "B03": {
+      "frames": 35,
+      "visual": "A thread of water leaves the gooseneck and meets the coffee without a splash; the left third of frame is empty",
+      "angle": "Three-quarter, level with the spout",
+      "light": "Same key; a single highlight from lid to spout tip, handle side in shadow",
+      "sound": "Water on coffee, close, music held"
+    },
+    "B04": {
+      "visual": "The kettle back on its base at frame right, the Vessa lockup and two lines of type at left",
+      "light": "Key only, steam lit from behind",
+      "sound": "The kettle set down, then silence"
+    }
+  }
+}

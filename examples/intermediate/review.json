@@ -1,0 +1,13 @@
+{
+  "reviewer": "worked example",
+  "what_was_reviewed": "Illustrative ratings that show how the file is filled in. No footage of this fictional app exists.",
+  "ratings": {
+    "light-shape": {"rating": 1, "evidence": "Kitchen inserts are top lit and flat"},
+    "material-truth": {"rating": 1, "evidence": "Food reads in close-ups, the fridge reads as grey plastic"},
+    "negative-space": {"rating": 2, "evidence": "Phone held to one third, type in the clear area"},
+    "colour-restraint": {"rating": 2, "evidence": "Warm neutrals and one green"},
+    "sound": {"rating": 1, "evidence": "Fridge hum drops out at the reveal; music otherwise continuous"},
+    "type-motion": {"rating": 2, "evidence": "One family, one ease, supers on the same baseline"},
+    "honesty": {"rating": 2, "evidence": "Every interface state is one the app produces"}
+  }
+}

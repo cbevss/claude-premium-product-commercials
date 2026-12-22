@@ -1,0 +1,15 @@
+{
+  "about": "Pantry Finch is a fictional meal-planning app.",
+  "product": {"name": "Pantry Finch", "category": "app", "one_liner": "Plans dinner from what is already in the kitchen"},
+  "brand": {"name": "Pantry Finch", "tagline": "Dinner is already here.", "cta": "Try Pantry Finch"},
+  "problem": {"visual": "A full fridge, door held open, and nothing decided"},
+  "outcome": {"visual": "Plates on the table while it is still light"},
+  "features": [
+    {"id": "scan", "type": "interface", "priority": 1, "proof": "demonstrable", "detail": "One photo of a shelf becomes a list of ingredients", "super": "One photo"},
+    {"id": "plan", "type": "automation", "priority": 2, "proof": "demonstrable", "detail": "Three dinners assemble from the list", "super": "Three dinners"},
+    {"id": "use-first", "type": "outcome", "priority": 3, "proof": "visible", "detail": "The spinach about to turn goes into tonight's pan", "super": "Uses it first"},
+    {"id": "share", "type": "collaboration", "priority": 4, "proof": "demonstrable", "detail": "A second phone ticks milk off the shared list"},
+    {"id": "love", "type": "outcome", "priority": 5, "proof": "claim", "detail": "Families love it"}
+  ],
+  "legal_supers": [{"text": "Recognition covers common packaged and fresh foods. Check allergens yourself.", "feature": "scan", "significant": true}]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Ledgerwren",
+    "category": "saas"
+  },
+  "brand": {
+    "name": "Ledgerwren",
+    "cta": "Book a demo"
+  },
+  "structure": "problem-solution",
+  "duration_s": 6,
+  "fps": "30000/1001",
+  "frame_count_policy": "nominal",
+  "total_frames": 180,
+  "market": "us",
+  "start_timecode": "00:00:00:00",
+  "beats": [
+    {
+      "id": "B01",
+      "role": "problem",
+      "start_frame": 0,
+      "frames": 45,
+      "end_frame": 45,
+      "tc_in": "00:00:00;00",
+      "tc_out": "00:00:01;15",
+      "seconds": 1.502,
+      "shot": {
+        "size": "CU",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "85-100 mm"
+      },
+      "visual": "Nine spreadsheets open and the office lights on a timer clicking off",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": false,
+      "shows_brand": false,
+      "transition_in": "cut"
+    },
+    {
+      "id": "B02",
+      "role": "reveal",
+      "start_frame": 45,
+      "frames": 68,
+      "end_frame": 113,
+      "tc_in": "00:00:01;15",
+      "tc_out": "00:00:03;23",
+      "seconds": 2.269,
+      "shot": {
+        "size": "UI",
+        "move": "screen-zoom",
+        "speed": "normal",
+        "lens": "screen capture"
+      },
+      "visual": "Ledgerwren answers it in one visible action",
+      "super": "",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "match-cut"
+    },
+    {
+      "id": "B03",
+      "role": "endcard",
+      "start_frame": 113,
+      "frames": 67,
+      "end_frame": 180,
+      "tc_in": "00:00:03;23",
+      "tc_out": "00:00:06;00",
+      "seconds": 2.236,
+      "shot": {
+        "size": "WS",
+        "move": "locked",
+        "speed": "normal",
+        "lens": "35 mm"
+      },
+      "visual": "End card: Ledgerwren lockup, Ledgerwren at rest, call to action",
+      "super": "Close the month, go home. Book a demo",
+      "feature": null,
+      "proof": "",
+      "shows_product": true,
+      "shows_brand": true,
+      "transition_in": "cut"
+    }
+  ],
+  "legal_supers": [],
+  "audio": [
+    {
+      "type": "audio window: music, voice and effects",
+      "start_frame": 0,
+      "end_frame": 180
+    }
+  ],
+  "notes": [
+    "'match' left out: its qualification needs 3.4 s, more than half of a 6 s spot.",
+    "Features left out at this length: flag, approve, sync, trail.",
+    "Claim only, not filmed (copy and legal): fast.",
+    "Legal super for 'match' omitted because the claim is not in this cut."
+  ]
+}

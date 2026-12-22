@@ -1,0 +1,109 @@
+{
+  "about": "One shot recipe per feature type. Lenses are full-frame equivalents. min_s is the shortest length at which the action can still be read; shorter than that, cut the feature rather than the shot.",
+  "types": {
+    "material": {
+      "size": "ECU", "move": "slide", "lens": "90-100 mm macro", "speed": "slow", "min_s": 1.0,
+      "light": "Large soft source seen at a grazing angle; the highlight must travel across the surface as the camera moves",
+      "visual": "Raking light travels across {detail}",
+      "proof": "Texture that changes as the light moves; no overlay text needed",
+      "avoid": "Flat frontal light, which removes the texture being advertised",
+      "related": "product-visualisation"
+    },
+    "mechanism": {
+      "size": "CU", "move": "locked", "lens": "70-100 mm", "speed": "normal", "min_s": 1.25,
+      "light": "Side key with a thin rim so moving parts separate from the body",
+      "visual": "{detail}, one complete cycle of the action, start to rest",
+      "proof": "The whole action in one unbroken take, with its real sound",
+      "avoid": "Cutting in the middle of the movement or speed-ramping over the decisive moment",
+      "related": "product-visualisation"
+    },
+    "interface": {
+      "size": "UI", "move": "screen-zoom", "lens": "screen capture", "speed": "normal", "min_s": 1.5,
+      "light": "Screen content at native resolution; match white point to the surrounding shots",
+      "visual": "{detail}: one action and its result",
+      "proof": "The real interface, one action and one visible consequence",
+      "avoid": "A tour of the screen, unreadably small type, or an interface that does not exist",
+      "related": "software-demo-production"
+    },
+    "control": {
+      "size": "ECU", "move": "locked", "lens": "90-100 mm macro", "speed": "normal", "min_s": 1.5,
+      "light": "Narrow source from the side so the dial, key or switch casts a short shadow; expose for any display first",
+      "visual": "{detail}: a finger, the control and its response in one frame",
+      "proof": "The touch, the click and the changed reading in one take",
+      "avoid": "A composited display, or a hand that hides the response",
+      "related": "product-visualisation"
+    },
+    "speed": {
+      "size": "CU", "move": "locked", "lens": "50-85 mm", "speed": "normal", "min_s": 1.5,
+      "light": "Unchanged from the previous shot so that only time differs",
+      "visual": "{detail} in real time, with the start and the finish both on screen",
+      "proof": "An uncut take with something in frame that shows elapsed time",
+      "avoid": "A time cut or time-lapse that hides the thing being claimed",
+      "related": "software-demo-production"
+    },
+    "outcome": {
+      "size": "MCU", "move": "slow-push", "lens": "50 mm", "speed": "normal", "min_s": 1.5,
+      "light": "Motivated daylight, soft, from one side",
+      "visual": "{detail}",
+      "proof": "A person behaving, not performing: the result visible in what they do next",
+      "avoid": "A smile at the camera, or a graph with no axis standing in for a result",
+      "related": "cinematic-storyboarding"
+    },
+    "integration": {
+      "size": "TOP", "move": "locked", "lens": "50 mm", "speed": "normal", "min_s": 1.5,
+      "light": "Even soft top light",
+      "visual": "{detail}: the two things meet and one visibly updates the other",
+      "proof": "Cause on one side of frame, effect on the other, in the same shot",
+      "avoid": "A ring of partner logos presented as proof",
+      "related": "motion-graphics"
+    },
+    "portability": {
+      "size": "MS", "move": "tracking", "lens": "35-50 mm", "speed": "normal", "min_s": 1.25,
+      "light": "Location light that matches where the object is carried",
+      "visual": "{detail}",
+      "proof": "A familiar object or hand in frame gives true scale",
+      "avoid": "An isolated product on a plain ground, which has no scale",
+      "related": "cinematic-storyboarding"
+    },
+    "endurance": {
+      "size": "WS", "move": "locked", "lens": "35 mm", "speed": "normal", "min_s": 1.5,
+      "light": "The light changes through the shot or between matched frames",
+      "visual": "{detail}",
+      "proof": "Time visibly passing while the product stays the same",
+      "avoid": "Stating hours or cycles that the footage cannot support without a legal super",
+      "related": "cinematic-storyboarding"
+    },
+    "invisible": {
+      "size": "MCU", "move": "locked", "lens": "50-85 mm", "speed": "normal", "min_s": 1.5,
+      "light": "Calm, low-contrast; the absence of drama is the point",
+      "visual": "The consequence of {detail}, seen in what does not happen",
+      "proof": "Show the behaviour it permits; name the mechanism in a short super",
+      "avoid": "Padlocks, shields, glowing networks and other stock symbols",
+      "related": "commercial-copywriting"
+    },
+    "sound": {
+      "size": "ECU", "move": "locked", "lens": "90-100 mm macro", "speed": "normal", "min_s": 1.25,
+      "light": "Single narrow source on the part that makes the sound",
+      "visual": "{detail}; music drops out so the sound is heard",
+      "proof": "Production sound of the real object, in the clear",
+      "avoid": "Replacing the real sound with a library effect the product cannot make",
+      "related": "cinematic-sound-design"
+    },
+    "automation": {
+      "size": "UI", "move": "locked", "lens": "screen capture", "speed": "normal", "min_s": 1.75,
+      "light": "Screen content at native resolution",
+      "visual": "{detail}: nobody touches anything and the finished result appears",
+      "proof": "Show the before state, hands away, then the after state",
+      "avoid": "Particle effects or a progress bar standing in for the result",
+      "related": "software-demo-production"
+    },
+    "collaboration": {
+      "size": "UI", "move": "screen-zoom", "lens": "screen capture", "speed": "normal", "min_s": 1.75,
+      "light": "Screen content at native resolution",
+      "visual": "{detail}: a second person's change arrives while the first is working",
+      "proof": "Two named cursors or two devices changing the same object",
+      "avoid": "A row of avatars with nothing happening",
+      "related": "software-demo-production"
+    }
+  }
+}

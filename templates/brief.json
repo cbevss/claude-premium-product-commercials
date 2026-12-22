@@ -1,0 +1,18 @@
+{
+  "about": "Copy this file, replace every value with your product, and pass it to beatsheet.py. Vessa K1 is fictional.",
+  "product": {"name": "Vessa K1", "category": "hardware", "one_liner": "A gooseneck kettle that holds the temperature you pour at"},
+  "brand": {"name": "Vessa", "tagline": "Pour it properly.", "cta": "See it at vessa.example"},
+  "audience": "People who already grind their own coffee",
+  "problem": {"visual": "A kettle boils over and the coffee bed spits"},
+  "outcome": {"visual": "The first sip, and the cup set down slowly"},
+  "features": [
+    {"id": "spout", "type": "mechanism", "priority": 1, "proof": "demonstrable", "detail": "The gooseneck lays a thread of water exactly where the hand points", "super": "A thread, not a splash"},
+    {"id": "hold", "type": "control", "priority": 2, "proof": "demonstrable", "detail": "The dial clicks to 93 degrees and the reading holds", "super": "Holds 93 degrees"},
+    {"id": "steel", "type": "material", "priority": 3, "proof": "visible", "detail": "the brushed steel shoulder and the walnut grip"},
+    {"id": "base", "type": "portability", "priority": 4, "proof": "visible", "detail": "One hand lifts it off the base beside an ordinary mug"},
+    {"id": "quiet", "type": "sound", "priority": 5, "proof": "demonstrable", "detail": "The dial's click, close"},
+    {"id": "loved", "type": "outcome", "priority": 6, "proof": "claim", "detail": "Baristas prefer it"}
+  ],
+  "moments": ["06:40, the kitchen is still dark", "10:15, a second cup at the desk", "15:00, tea instead", "21:30, the kettle wiped and set back"],
+  "legal_supers": [{"text": "Holds within 1 degree for 30 minutes in a 20 degree room.", "feature": "hold"}]
+}
